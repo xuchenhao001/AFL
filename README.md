@@ -1,3 +1,5 @@
+
+
 # Blockchain-Based Asynchronous Federated Learning
 
 Blockchain-Based Asynchronous Federated Learning (BAFL) code. Based on Hyperledger Fabric v2.3.
@@ -178,7 +180,7 @@ python3 fed_avg.py
 nohup python3 -u fed_avg.py > fed_avg.log 2>&1 &
 ```
 
-Trigger training to start:
+Trigger training to start (replace `localhost` with the first peer's IP when running from another host):
 
 ```bash
 curl -i -X GET 'http://localhost:8888/messages'
